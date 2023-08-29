@@ -1,7 +1,7 @@
 {
-  "name": "feebh",
+  "name": "nazo",
   "version": "1.0.0",
-  "description": "feebh is a mobile appilcation that helps users to easily manage finance when it comes to power and many more",
+  "description": "nazo is a mobile appilcation that helps users to easily manage finance when it comes to power and many more",
   "main": "index.js",
   "keywords": [],
   "homepage": "",
@@ -19,11 +19,11 @@
     "url": "https://github.com/IHIMEKPEN"
   },
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "nodemon src/index.ts",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && nodemon src/index.ts",
     "prebuild": "rm -rf ./dist",
     "postbuild": "cp -r src/views dist/views",
-    "build": "tsc -p tsconfig.build.json",
+    "build": "node init && tsc -p tsconfig.build.json",
     "precompile": "rm -rf ./dist",
     "postcompile": "cp -r src/views dist/views",
     "compile": "tsc -p tsconfig.build.json",
@@ -66,6 +66,7 @@
     "module-alias": "^2.2.2",
     "mongoose": "^7.0.1",
     "multer": "^1.4.4",
+    "node-fetch": "^3.3.2",
     "node-geocoder": "^4.2.0",
     "nodemailer": "^6.9.1",
     "nodemailer-express-handlebars": "^6.1.0",
